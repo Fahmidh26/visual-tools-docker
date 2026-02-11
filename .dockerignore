@@ -1,0 +1,47 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment
+.env
+.env.backup
+.env.testing
+
+# Documentation
+*.md
+!README.md
+
+# Tests
+tests/
+phpunit.xml
+.phpunit.result.cache
+
+# Storage (will be mounted as volume)
+storage/logs/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+
+# Cache
+bootstrap/cache/
+
+# Misc
+.DS_Store
+Thumbs.db
+.editorconfig
